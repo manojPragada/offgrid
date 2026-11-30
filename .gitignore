@@ -1,0 +1,7 @@
+# PlatformIO build output and downloaded libraries
+.pio/
+# local backups
+backup-*/
+# editor and OS files
+.vscode/
+.DS_Store
